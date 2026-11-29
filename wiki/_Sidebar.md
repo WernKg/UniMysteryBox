@@ -1,5 +1,6 @@
 ### 📖 UniMysteryBox
 - [🏠 Trang chủ (Home)](Home.md)
+- [🎮 Cẩm nang Chi tiết (Gameplay)](Gameplay-Guide.md)
 - [⌨️ Lệnh & Quyền hạn](Commands-and-Permissions.md)
 - [⚙️ Cấu hình (Configuration)](Configuration.md)
 - [🔌 Placeholders & Tích hợp](Placeholders-and-Hooks.md)
@@ -19,7 +20,7 @@
 - [Uni-TuTienCore](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/Home.md)
 - [UniGacha](https://github.com/WernKg/UniGacha/blob/main/wiki/Home.md)
 - [UniItemEvolution](https://github.com/WernKg/UniItemEvolution/blob/main/wiki/Home.md)
-- [UniMysteryBox](https://github.com/WernKg/UniMysteryBox/blob/main/wiki/Home.md) **(đang xem)**
+- [UniMysteryBox](Home.md) **(đang xem)**
 - [UniAdventurers-Path](https://github.com/WernKg/UniAdventurers-Path/blob/main/wiki/Home.md)
 - [UniSpirits](https://github.com/WernKg/UniSpirits/blob/main/wiki/Home.md)
 - [UniStore](https://github.com/WernKg/UniStore/blob/main/wiki/Home.md)
